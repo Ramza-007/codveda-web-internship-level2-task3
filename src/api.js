@@ -9,7 +9,7 @@ async function request(url, options) {
         response = await fetch(url, options);
     } catch (err) {
         if (err.name === 'AbortError') throw err;   // we cancelled it on purpose
-        throw new Error('Network problem. Check your connection and try again.');
+        throw new Error('Network problem. Check your connection and try again.', { cause: err });
     }
     if (!response.ok) {
         throw new Error('The weather service had a problem. Try again in a moment.');

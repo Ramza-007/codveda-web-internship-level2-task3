@@ -1,5 +1,4 @@
-﻿// SearchForm.jsx
-
+﻿
 import { useState } from 'react';
 
 // A form for searching a city by name. It validates the input and calls onSearch(name) when submitted.
